@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aakarshi006/leetcode-/tree/master/0001-two-sum) |
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Aakarshi006/leetcode-/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Aakarshi006/leetcode-/tree/master/0075-sort-colors) |
@@ -17,6 +18,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aakarshi006/leetcode-/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/Aakarshi006/leetcode-/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Aakarshi006/leetcode-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aakarshi006/leetcode-/tree/master/0217-contains-duplicate) |
