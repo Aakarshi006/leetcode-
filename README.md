@@ -6,12 +6,14 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0128-longest-consecutive-sequence](https://github.com/Aakarshi006/leetcode-/tree/master/0128-longest-consecutive-sequence) |
+| [0217-contains-duplicate](https://github.com/Aakarshi006/leetcode-/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Aakarshi006/leetcode-/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Aakarshi006/leetcode-/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Aakarshi006/leetcode-/tree/master/0128-longest-consecutive-sequence) |
+| [0217-contains-duplicate](https://github.com/Aakarshi006/leetcode-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Aakarshi006/leetcode-/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aakarshi006/leetcode-/tree/master/0268-missing-number) |
 ## Math
@@ -29,6 +31,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/Aakarshi006/leetcode-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Aakarshi006/leetcode-/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aakarshi006/leetcode-/tree/master/0268-missing-number) |
 ## Union-Find
