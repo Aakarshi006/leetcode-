@@ -11,6 +11,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Aakarshi006/leetcode-/tree/master/0128-longest-consecutive-sequence) |
+| [0242-valid-anagram](https://github.com/Aakarshi006/leetcode-/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aakarshi006/leetcode-/tree/master/0268-missing-number) |
 ## Math
 |  |
@@ -27,6 +28,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Aakarshi006/leetcode-/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aakarshi006/leetcode-/tree/master/0268-missing-number) |
 ## Union-Find
 |  |
@@ -48,4 +50,8 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Aakarshi006/leetcode-/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
