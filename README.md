@@ -7,6 +7,7 @@
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0128-longest-consecutive-sequence](https://github.com/Aakarshi006/leetcode-/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/Aakarshi006/leetcode-/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/Aakarshi006/leetcode-/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Aakarshi006/leetcode-/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Aakarshi006/leetcode-/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Aakarshi006/leetcode-/tree/master/0485-max-consecutive-ones) |
@@ -68,4 +69,8 @@
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/Aakarshi006/leetcode-/tree/master/0796-rotate-string) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/Aakarshi006/leetcode-/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
