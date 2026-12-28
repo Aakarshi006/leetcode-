@@ -8,6 +8,7 @@
 | [0053-maximum-subarray](https://github.com/Aakarshi006/leetcode-/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Aakarshi006/leetcode-/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/Aakarshi006/leetcode-/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/Aakarshi006/leetcode-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aakarshi006/leetcode-/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Aakarshi006/leetcode-/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Aakarshi006/leetcode-/tree/master/0268-missing-number) |
@@ -17,6 +18,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Aakarshi006/leetcode-/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/Aakarshi006/leetcode-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aakarshi006/leetcode-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Aakarshi006/leetcode-/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aakarshi006/leetcode-/tree/master/0268-missing-number) |
@@ -36,6 +38,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Aakarshi006/leetcode-/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/Aakarshi006/leetcode-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aakarshi006/leetcode-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Aakarshi006/leetcode-/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aakarshi006/leetcode-/tree/master/0268-missing-number) |
@@ -90,4 +93,13 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Aakarshi006/leetcode-/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Aakarshi006/leetcode-/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aakarshi006/leetcode-/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aakarshi006/leetcode-/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
