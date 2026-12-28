@@ -7,6 +7,7 @@
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0128-longest-consecutive-sequence](https://github.com/Aakarshi006/leetcode-/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/Aakarshi006/leetcode-/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Aakarshi006/leetcode-/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -38,6 +39,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
+| [0283-move-zeroes](https://github.com/Aakarshi006/leetcode-/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/Aakarshi006/leetcode-/tree/master/0392-is-subsequence) |
 ## Dynamic Programming
 |  |
