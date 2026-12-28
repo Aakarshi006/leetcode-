@@ -38,10 +38,12 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
+| [0392-is-subsequence](https://github.com/Aakarshi006/leetcode-/tree/master/0392-is-subsequence) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
+| [0392-is-subsequence](https://github.com/Aakarshi006/leetcode-/tree/master/0392-is-subsequence) |
 ## Stack
 |  |
 | ------- |
@@ -54,6 +56,7 @@
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Aakarshi006/leetcode-/tree/master/0242-valid-anagram) |
+| [0392-is-subsequence](https://github.com/Aakarshi006/leetcode-/tree/master/0392-is-subsequence) |
 | [0796-rotate-string](https://github.com/Aakarshi006/leetcode-/tree/master/0796-rotate-string) |
 ## String Matching
 |  |
