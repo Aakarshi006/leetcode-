@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/Aakarshi006/leetcode-/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/Aakarshi006/leetcode-/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/Aakarshi006/leetcode-/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Aakarshi006/leetcode-/tree/master/0238-product-of-array-except-self) |
@@ -33,6 +34,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Aakarshi006/leetcode-/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/Aakarshi006/leetcode-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Aakarshi006/leetcode-/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aakarshi006/leetcode-/tree/master/0268-missing-number) |
@@ -44,6 +46,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/Aakarshi006/leetcode-/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/Aakarshi006/leetcode-/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/Aakarshi006/leetcode-/tree/master/0392-is-subsequence) |
 ## Dynamic Programming
@@ -73,4 +76,12 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Aakarshi006/leetcode-/tree/master/0238-product-of-array-except-self) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Aakarshi006/leetcode-/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Aakarshi006/leetcode-/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
