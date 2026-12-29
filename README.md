@@ -55,6 +55,7 @@
 | [0075-sort-colors](https://github.com/Aakarshi006/leetcode-/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/Aakarshi006/leetcode-/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/Aakarshi006/leetcode-/tree/master/0392-is-subsequence) |
+| [0876-middle-of-the-linked-list](https://github.com/Aakarshi006/leetcode-/tree/master/0876-middle-of-the-linked-list) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -108,6 +109,7 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Aakarshi006/leetcode-/tree/master/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Aakarshi006/leetcode-/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
