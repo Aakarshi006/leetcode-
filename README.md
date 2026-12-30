@@ -30,6 +30,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Aakarshi006/leetcode-/tree/master/0002-add-two-numbers) |
 | [0268-missing-number](https://github.com/Aakarshi006/leetcode-/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
@@ -117,6 +118,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Aakarshi006/leetcode-/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Aakarshi006/leetcode-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Aakarshi006/leetcode-/tree/master/0021-merge-two-sorted-lists) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Aakarshi006/leetcode-/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -131,6 +133,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Aakarshi006/leetcode-/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Aakarshi006/leetcode-/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/Aakarshi006/leetcode-/tree/master/0206-reverse-linked-list) |
 ## Floyd's Cycle Finding Algorithm
