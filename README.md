@@ -54,6 +54,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Aakarshi006/leetcode-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Aakarshi006/leetcode-/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Aakarshi006/leetcode-/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -116,6 +117,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Aakarshi006/leetcode-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Aakarshi006/leetcode-/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Aakarshi006/leetcode-/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Aakarshi006/leetcode-/tree/master/0141-linked-list-cycle) |
