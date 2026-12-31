@@ -80,6 +80,7 @@
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/Aakarshi006/leetcode-/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Aakarshi006/leetcode-/tree/master/0234-palindrome-linked-list) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Aakarshi006/leetcode-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -90,6 +91,7 @@
 | [0242-valid-anagram](https://github.com/Aakarshi006/leetcode-/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/Aakarshi006/leetcode-/tree/master/0392-is-subsequence) |
 | [0796-rotate-string](https://github.com/Aakarshi006/leetcode-/tree/master/0796-rotate-string) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Aakarshi006/leetcode-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## String Matching
 |  |
 | ------- |
