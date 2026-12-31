@@ -1,0 +1,32 @@
+class Solution {
+    public int evalRPN(String[] tokens) {
+        Stack<Integer>st=new Stack<>();
+        int first,second;
+        for(String c:tokens){
+            if(c.equals("+")){
+                first=st.pop();
+                second=st.pop();
+                st.push(second+first);
+            }
+            else if(c.equals("-")){
+                first=st.pop();
+                second=st.pop();
+                st.push(second-first);
+            }
+            else if(c.equals("*")){
+                first=st.pop();
+                second=st.pop();
+                st.push(second*first);
+
+            }
+            else if(c.equals("/")){
+                first=st.pop();
+                second=st.pop();
+                st.push(second/first);
+            }else{
+                st.push(Integer.parseInt(c));
+            }
+        }
+        return st.peek();
+    }
+}
