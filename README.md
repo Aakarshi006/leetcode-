@@ -77,6 +77,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Aakarshi006/leetcode-/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/Aakarshi006/leetcode-/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Aakarshi006/leetcode-/tree/master/0234-palindrome-linked-list) |
@@ -88,6 +89,7 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Aakarshi006/leetcode-/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/Aakarshi006/leetcode-/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/Aakarshi006/leetcode-/tree/master/0392-is-subsequence) |
 | [0796-rotate-string](https://github.com/Aakarshi006/leetcode-/tree/master/0796-rotate-string) |
@@ -151,4 +153,8 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Aakarshi006/leetcode-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Aakarshi006/leetcode-/tree/master/0142-linked-list-cycle-ii) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Aakarshi006/leetcode-/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
