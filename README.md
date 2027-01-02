@@ -69,6 +69,7 @@
 | [0234-palindrome-linked-list](https://github.com/Aakarshi006/leetcode-/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Aakarshi006/leetcode-/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/Aakarshi006/leetcode-/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/Aakarshi006/leetcode-/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/Aakarshi006/leetcode-/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Aakarshi006/leetcode-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Dynamic Programming
@@ -86,6 +87,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Aakarshi006/leetcode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/Aakarshi006/leetcode-/tree/master/0234-palindrome-linked-list) |
 | [0739-daily-temperatures](https://github.com/Aakarshi006/leetcode-/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/Aakarshi006/leetcode-/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Aakarshi006/leetcode-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
@@ -99,6 +101,7 @@
 | [0242-valid-anagram](https://github.com/Aakarshi006/leetcode-/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/Aakarshi006/leetcode-/tree/master/0392-is-subsequence) |
 | [0796-rotate-string](https://github.com/Aakarshi006/leetcode-/tree/master/0796-rotate-string) |
+| [0844-backspace-string-compare](https://github.com/Aakarshi006/leetcode-/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Aakarshi006/leetcode-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## String Matching
 |  |
@@ -163,4 +166,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Aakarshi006/leetcode-/tree/master/0020-valid-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Aakarshi006/leetcode-/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
