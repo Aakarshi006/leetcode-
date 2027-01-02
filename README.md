@@ -36,6 +36,7 @@
 | [0002-add-two-numbers](https://github.com/Aakarshi006/leetcode-/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Aakarshi006/leetcode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/Aakarshi006/leetcode-/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/Aakarshi006/leetcode-/tree/master/0509-fibonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -79,6 +80,7 @@
 | [0042-trapping-rain-water](https://github.com/Aakarshi006/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Aakarshi006/leetcode-/tree/master/0053-maximum-subarray) |
 | [0392-is-subsequence](https://github.com/Aakarshi006/leetcode-/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/Aakarshi006/leetcode-/tree/master/0509-fibonacci-number) |
 ## Stack
 |  |
 | ------- |
@@ -161,6 +163,7 @@
 | [0143-reorder-list](https://github.com/Aakarshi006/leetcode-/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Aakarshi006/leetcode-/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Aakarshi006/leetcode-/tree/master/0234-palindrome-linked-list) |
+| [0509-fibonacci-number](https://github.com/Aakarshi006/leetcode-/tree/master/0509-fibonacci-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -175,4 +178,8 @@
 | ------- |
 | [0735-asteroid-collision](https://github.com/Aakarshi006/leetcode-/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/Aakarshi006/leetcode-/tree/master/0844-backspace-string-compare) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Aakarshi006/leetcode-/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
